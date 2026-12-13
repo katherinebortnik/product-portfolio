@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-const A = "/assets";
+const A = ${import.meta.env.BASE_URL}assets;
 
 const assets = {
   boftGraphic: `${A}/079147ebdf09fda2.png`,
