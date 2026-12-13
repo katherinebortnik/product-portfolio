@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21.5" height="20.5" viewBox="0 0 21.5 20.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_135" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="21">
+<g id="Group">
+<g id="Group_2">
+<path id="Vector" d="M14.75 7.75H6.75C3.4365 7.75 0.75 10.4365 0.75 13.75C0.75 17.0635 3.4365 19.75 6.75 19.75H14.75C18.0635 19.75 20.75 17.0635 20.75 13.75C20.75 10.4365 18.0635 7.75 14.75 7.75Z" fill="white" stroke-width="1.5" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_2" d="M6.75 11.75V15.75M4.75 13.75H8.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path id="Vector_3" d="M10.75 6.75V4.607C10.75 4.05472 11.1977 3.607 11.75 3.607H13.75C14.3023 3.607 14.75 3.15928 14.75 2.607V0.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_4" d="M14.75 15.75C15.2804 15.75 15.7891 15.5393 16.1642 15.1642C16.5393 14.7891 16.75 14.2804 16.75 13.75C16.75 13.2196 16.5393 12.7109 16.1642 12.3358C15.7891 11.9607 15.2804 11.75 14.75 11.75C14.2196 11.75 13.7109 11.9607 13.3358 12.3358C12.9607 12.7109 12.75 13.2196 12.75 13.75C12.75 14.2804 12.9607 14.7891 13.3358 15.1642C13.7109 15.5393 14.2196 15.75 14.75 15.75Z" fill="black" stroke-width="1.5" stroke-linejoin="round" stroke="black"/>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_0_135)">
+<path id="Vector_5" d="M-1.25 -1.25H22.75V22.75H-1.25V-1.25Z" fill="white"/>
+</g>
+</g>
+</svg>
