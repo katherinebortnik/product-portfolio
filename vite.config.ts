@@ -1000,5 +1000,14 @@ function fixGitHubPagesAssetPaths(): Plugin {
         map: null,
       }
     },
+    renderChunk(code) {
+  if (!code.includes('/assets/')) return null
+  return {
+    code: code
+      .replaceAll('"/assets/', '"/product-portfolio/assets/')
+      .replaceAll("'/assets/", "'/product-portfolio/assets/"),
+    map: null,
+  }
+},
   }
 }
