@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import BoftCaseStudyDesktop1920 from "./BoftCaseStudy";
+import FlaneurCaseStudyDesktop1920Light from "./FlaneurCaseStudy";
 
-const A = "/product-portfolio/assets";
+const A = "/assets";
 
 const assets = {
   boftGraphic: `${A}/079147ebdf09fda2.png`,
@@ -217,7 +219,7 @@ const projects: Project[] = [
   },
 ];
 
-function CaseButton({ active }: { active?: boolean }) {
+function CaseButton({ active, onClick }: { active?: boolean; onClick?: () => void }) {
   return (
     <button
       type="button"
@@ -225,7 +227,10 @@ function CaseButton({ active }: { active?: boolean }) {
       className="case-button"
       onClick={(event) => {
         event.stopPropagation();
-        if (active) document.querySelector("#gallery")?.scrollIntoView({ behavior: "smooth" });
+        if (active) {
+          if (onClick) onClick();
+          else document.querySelector("#gallery")?.scrollIntoView({ behavior: "smooth" });
+        }
       }}
     >
       смотреть кейс
@@ -256,10 +261,33 @@ function ProjectVisual({ type }: { type: Project["image"] }) {
   return <PhoneVisual screen={screen} kind={type} />;
 }
 
-function ProjectCard({ project }: { project: Project }) {
+function ProjectCard({
+  project,
+  onOpenFlaneur,
+  onOpenBoft,
+}: {
+  project: Project;
+  onOpenFlaneur: () => void;
+  onOpenBoft: () => void;
+}) {
+  const isFlaneur = project.image === "flaneur";
+  const isBoft = project.image === "boft";
+  const onOpenCase = isFlaneur ? onOpenFlaneur : isBoft ? onOpenBoft : undefined;
   return (
     <Reveal>
-      <article className={`project-card ${project.active ? "is-active" : ""}`}>
+      <article
+        className={`project-card ${project.active ? "is-active" : ""}`}
+        onClick={onOpenCase}
+        onKeyDown={
+          onOpenCase
+            ? (event) => {
+                if (event.key === "Enter" || event.key === " ") onOpenCase();
+              }
+            : undefined
+        }
+        role={onOpenCase ? "link" : undefined}
+        tabIndex={onOpenCase ? 0 : undefined}
+      >
         <div className="project-heading">
           {project.latest && <span>последняя работа</span>}
         </div>
@@ -283,7 +311,7 @@ function ProjectCard({ project }: { project: Project }) {
                 <dd>{project.timeline}</dd>
               </div>
             </dl>
-            <CaseButton active={project.active} />
+            <CaseButton active={project.active} onClick={onOpenCase} />
           </div>
           <ProjectVisual type={project.image} />
         </div>
@@ -398,13 +426,38 @@ function Footer() {
 }
 
 export default function App() {
+  const [screen, setScreen] = useState<"portfolio" | "flaneur" | "boft">("portfolio");
+
+  const showPortfolio = () => {
+    setScreen("portfolio");
+    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
+  };
+
+  const showFlaneur = () => {
+    setScreen("flaneur");
+    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
+  };
+
+  const showBoft = () => {
+    setScreen("boft");
+    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
+  };
+
+  if (screen === "flaneur") {
+    return <FlaneurCaseStudyDesktop1920Light onBack={showPortfolio} />;
+  }
+
+  if (screen === "boft") {
+    return <BoftCaseStudyDesktop1920 onBack={showPortfolio} />;
+  }
+
   return (
     <main id="top">
       <Header />
       <PreviewRail />
       <div className="portfolio">
         {projects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard key={project.title} project={project} onOpenFlaneur={showFlaneur} onOpenBoft={showBoft} />
         ))}
         <Gallery />
       </div>

@@ -1,0 +1,401 @@
+.BoftCaseStudyDesktop1920 {
+  display: flex;
+  width: 100%;
+  min-width: 1200px;
+  min-height: 100dvh;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: #f2f2f2;
+  color: #000;
+  font-family: "Inter:Extra Light", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 200;
+  line-height: 28px;
+}
+
+.BoftCaseStudyDesktop1920 .PageContainer {
+  display: flex;
+  width: 1200px;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+  padding: 20px 40px 40px;
+}
+
+.BoftCaseStudyDesktop1920 .Header {
+  display: flex;
+  width: 100%;
+  height: 44px;
+  align-items: center;
+}
+
+.BoftCaseStudyDesktop1920 .HeaderNavigation {
+  display: flex;
+  width: 100%;
+  height: 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.BoftCaseStudyDesktop1920 .BrandHomeLink {
+  width: 165px;
+}
+
+.BoftCaseStudyDesktop1920 .HeaderContactLinks {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.BoftCaseStudyDesktop1920 .Header a {
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.BoftCaseStudyDesktop1920 .Header a:hover {
+  opacity: 0.5;
+}
+
+.BoftCaseStudyDesktop1920 .CaseStudyContent,
+.BoftCaseStudyDesktop1920 .CaseStudySections {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .Hero {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  padding-top: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .HeroIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .Component2,
+.BoftCaseStudyDesktop1920 .IconBack {
+  display: block;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.BoftCaseStudyDesktop1920 .Component2 img,
+.BoftCaseStudyDesktop1920 .IconBack img {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.BoftCaseStudyDesktop1920 .HeroCopy {
+  display: flex;
+  width: 560px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.BoftCaseStudyDesktop1920 .HeroCopy > a {
+  color: rgb(0 0 0 / 40%);
+}
+
+.BoftCaseStudyDesktop1920 .HeroCopy h1 {
+  font-size: 45px;
+  font-weight: 200;
+  line-height: 56px;
+}
+
+.BoftCaseStudyDesktop1920 .ImageBoftCharacterSet {
+  width: 367px;
+  height: 114px;
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .MediaDemoVideo {
+  width: 100%;
+  height: 529px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .Divider {
+  width: 100%;
+  height: 2px;
+  flex: 0 0 2px;
+  background: #d9d9d9;
+}
+
+.BoftCaseStudyDesktop1920 .SectionIdeaAndProblem {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .IdeaAndProblemContent,
+.BoftCaseStudyDesktop1920 .Detail,
+.BoftCaseStudyDesktop1920 .MotionRationaleContent {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 336px 1fr;
+}
+
+.BoftCaseStudyDesktop1920 .IdeaAndProblemContent h2,
+.BoftCaseStudyDesktop1920 .IdeaAndProblemContent h3,
+.BoftCaseStudyDesktop1920 .DetailLabel,
+.BoftCaseStudyDesktop1920 .MotionRationaleContent h2 {
+  font-family: "Inter:Regular", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.BoftCaseStudyDesktop1920 .IdeaAndProblemContent h3:not(:first-child) {
+  margin-top: 0;
+}
+
+.BoftCaseStudyDesktop1920 .IdeaAndProblemContent .regular {
+  font-family: "Inter:Regular", Inter, sans-serif;
+  font-weight: 400;
+}
+
+.BoftCaseStudyDesktop1920 .ProjectDetails {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.BoftCaseStudyDesktop1920 .SectionVisualDesign {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.BoftCaseStudyDesktop1920 .DesignOverview {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.BoftCaseStudyDesktop1920 .ArtworkHeroCrop {
+  width: 100%;
+  height: 1150px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .ArtworkHeroBackground {
+  position: relative;
+  width: 100%;
+  height: 1320px;
+  transform: translateY(-170px);
+  overflow: hidden;
+  border-radius: 22px;
+  background: #0f1222;
+}
+
+.BoftCaseStudyDesktop1920 .ArtworkHeroBackground img {
+  position: absolute;
+  top: 176px;
+  left: 0;
+  width: 1120px;
+  height: 1073px;
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .ImageUserJourneyDiagram {
+  width: 100%;
+  aspect-ratio: 4096 / 923;
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .SectionMotionRationale {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.BoftCaseStudyDesktop1920 .MotionRationaleContent > div {
+  opacity: 0.6;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryIntroRow {
+  display: grid;
+  width: 1100px;
+  grid-template-columns: 550px 550px;
+  gap: 10px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryIntroRow > img,
+.BoftCaseStudyDesktop1920 .ImageVirtualCountdownConcept {
+  width: 550px;
+  height: 601px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryIntroRow > img {
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .ImageVirtualCountdownConcept img {
+  width: 550px;
+  height: 697px;
+  transform: translateY(-96px);
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryMotionStudies {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryTwoColumnRow {
+  display: grid;
+  width: 100%;
+  height: 592px;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryTwoColumnRow img {
+  position: absolute;
+  top: 0;
+  width: 614px;
+  height: 614px;
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .CardCountdownRingCrop img {
+  left: -22px;
+}
+
+.BoftCaseStudyDesktop1920 .CardClockCrop img {
+  left: -29px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryThreeColumnRow {
+  display: grid;
+  width: 100%;
+  height: 367px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.BoftCaseStudyDesktop1920 .GalleryThreeColumnRow img {
+  width: 100%;
+  height: 367px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .ImageBrandingAndKiosk {
+  width: 1120px;
+  height: 704px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .ImageBrandingAndKiosk img {
+  width: 100%;
+  height: 709px;
+  transform: translateY(-5px);
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .ImageThankYou {
+  width: 1120px;
+  height: 329px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.BoftCaseStudyDesktop1920 .ImageThankYou img {
+  width: 1120px;
+  height: 597px;
+  transform: translateY(-166px);
+  object-fit: cover;
+}
+
+.BoftCaseStudyDesktop1920 .NavigationBackToProjects {
+  display: flex;
+  width: 1200px;
+  align-items: center;
+  gap: 24px;
+  padding: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .NavigationBackToProjects > button:last-child {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContacts {
+  display: flex;
+  width: 1200px;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px 0 80px;
+}
+
+.BoftCaseStudyDesktop1920 .FooterDividerInset {
+  padding: 0 40px;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactRow {
+  display: grid;
+  grid-template-columns: 1fr auto 469px;
+  justify-content: space-between;
+  padding-left: 40px;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactRow > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactRow span {
+  opacity: 0.4;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactRow a {
+  color: #000;
+  text-decoration: none;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactRow > div:last-child a {
+  text-decoration: underline;
+}

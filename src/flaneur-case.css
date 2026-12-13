@@ -1,0 +1,1268 @@
+@font-face {
+  font-family: "Inter:Extra Light Italic";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: italic;
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "Onest:Medium";
+  src: url("https://static.figma.com/font/Onest_wght__1") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+}
+
+.FlaneurCaseStudyDesktop1920Light {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 1200px;
+  min-height: 100dvh;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: #f2f2f2;
+  color: #000;
+  font-family: "Inter:Extra Light", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 200;
+  line-height: 28px;
+}
+
+.PageContentContainer {
+  z-index: 1;
+  display: flex;
+  width: 1200px;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+  padding: 20px 40px 40px;
+}
+
+.HeaderNavigation {
+  display: flex;
+  width: 100%;
+  height: 44px;
+  align-items: center;
+}
+
+.NavigationContentRow {
+  display: flex;
+  width: 100%;
+  height: 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.NavigationAuthorSlot {
+  width: 165px;
+}
+
+.NavigationContactLinks {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.HeaderNavigation a {
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.HeaderNavigation a:hover {
+  opacity: 0.5;
+}
+
+.MainCaseStudy,
+.CaseStudySections {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.Hero {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  padding-top: 40px;
+}
+
+.HeroIntroColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.Component2,
+.IconBack {
+  display: block;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.Component2 img,
+.IconBack img {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.HeroTextStack {
+  display: flex;
+  width: 560px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.HeroTextStack > span {
+  color: rgb(0 0 0 / 40%);
+}
+
+.HeroTextStack h1 {
+  width: 591px;
+  font-size: 45px;
+  font-weight: 200;
+  line-height: 56px;
+}
+
+.HeroTextStack p {
+  width: 560px;
+}
+
+.HeroBrandIcons {
+  width: 367px;
+  height: 114px;
+  object-fit: cover;
+}
+
+.VideoProductOverview {
+  width: 100%;
+  aspect-ratio: 1692 / 800;
+  border-radius: 22px;
+}
+
+.Divider {
+  width: 100%;
+  height: 2px;
+  flex: 0 0 2px;
+  background: #d9d9d9;
+}
+
+.IdeaAndProblem,
+.Research,
+.HomeScreen,
+.RouteBuilder,
+.UsabilityTesting,
+.RouteSelection,
+.WalkingExperience,
+.Summary {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 40px;
+  overflow: hidden;
+}
+
+.LabelContentRow,
+.Fact,
+.InsightRow {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 336px 1fr;
+}
+
+.LabelContentRow h2,
+.FactLabel {
+  font-family: "Inter:Regular", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.LabelContentRow > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ProjectFacts {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ResearchContentStack {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 4px;
+  opacity: 0.6;
+}
+
+.InsightRow h3 {
+  width: 220px;
+  font-family: "Inter:Bold", Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.InsightBody {
+  opacity: 0.6;
+}
+
+.ResearchContentStack .InsightBody {
+  opacity: 1;
+}
+
+.InsightBody p + p {
+  margin-top: 28px;
+}
+
+.InsightBody ul,
+.InsightBody ol {
+  margin: 0;
+  padding-left: 28px;
+}
+
+.InsightBody strong {
+  font-family: "Inter:Bold", Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.InsightBody em {
+  font-family: "Inter:Extra Light Italic", Inter, sans-serif;
+  font-style: italic;
+  font-variation-settings: "slnt" -10;
+}
+
+.ResearchArtifacts {
+  position: relative;
+  width: 1120px;
+  height: 1306px;
+}
+
+.ResearchArtifacts img {
+  position: absolute;
+  left: 0;
+  width: 1120px;
+  object-fit: cover;
+}
+
+.ResearchArtifacts img:nth-child(1) {
+  top: 0;
+  height: 630px;
+  border: 1px solid rgb(0 0 0 / 5%);
+  border-radius: 22px;
+}
+
+.ResearchArtifacts img:nth-child(2) {
+  top: 564px;
+  height: 458px;
+}
+
+.ResearchArtifacts img:nth-child(3) {
+  top: 923px;
+  height: 383px;
+}
+
+.HomeScreen {
+  gap: 40px;
+}
+
+.HomeScreenVideoShowcase {
+  display: flex;
+  width: 100%;
+  height: 636px;
+  align-items: center;
+  justify-content: center;
+  gap: 120px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #000;
+  padding: 40px;
+}
+
+.HomeScreenVideoShowcase > div {
+  width: 255px;
+  height: 556px;
+  border-radius: 26px;
+}
+
+.RouteBuilderImageCrop {
+  width: 100%;
+  height: 748px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #1c1b1f;
+}
+
+.RouteBuilderImageCrop img {
+  width: 1117px;
+  height: 755px;
+  object-fit: cover;
+}
+
+.UsabilityTestingComparisonRow {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 539px 550px;
+  gap: 10px;
+}
+
+.UsabilityTestingComparisonRow img {
+  width: 100%;
+  height: 505px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.RouteSelectionImageCrop {
+  width: 100%;
+  height: 680px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #1c1b1f;
+}
+
+.RouteSelectionImageCrop img {
+  width: 1243px;
+  height: 639px;
+  transform: translate(-62px, 18px);
+  object-fit: cover;
+}
+
+.WalkingExperienceShowcaseStack {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.WalkingExperienceCollageCrop {
+  position: relative;
+  width: 100%;
+  height: 566px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #1c1b1f;
+}
+
+.WalkingExperienceCollageCrop img {
+  position: absolute;
+  object-fit: cover;
+}
+
+.WalkingCollage1 {
+  top: -261px;
+  left: -295px;
+  width: 1611px;
+  height: 928px;
+}
+
+.WalkingCollage2 {
+  top: -40px;
+  left: -2px;
+  width: 1122px;
+  height: 646px;
+}
+
+.WalkingCollage3 {
+  top: -230px;
+  left: -240px;
+  width: 1502px;
+  height: 865px;
+}
+
+.WalkingCollage4 {
+  top: -211px;
+  left: -192px;
+  width: 1501px;
+  height: 864px;
+}
+
+.WalkingExperienceScreenComparison {
+  position: relative;
+  width: 100%;
+  height: 459px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #1c1b1f;
+}
+
+.WalkingExperienceScreenComparison img {
+  position: absolute;
+  object-fit: cover;
+}
+
+.WalkingScreen1 {
+  top: 40px;
+  left: 904px;
+  width: 176px;
+  height: 380px;
+}
+
+.WalkingScreen2 {
+  top: 27px;
+  left: 34px;
+  width: 185px;
+  height: 400px;
+}
+
+.WalkingScreen3 {
+  top: 27px;
+  left: 242px;
+  width: 298px;
+  height: 644px;
+}
+
+.WalkingScreen4 {
+  top: -248px;
+  left: 567px;
+  width: 309px;
+  height: 668px;
+}
+
+.VisualGallery {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.GalleryBrandAndAppRow,
+.GalleryLifestyleRow,
+.GalleryMotionAndMascotRow,
+.GalleryFinalShowcaseRow {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.GalleryBrandAndAppRow > img {
+  width: 625px;
+  height: 466px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.ImageAppShowcase {
+  width: 485px;
+  height: 466px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #000;
+}
+
+.ImageAppShowcase img {
+  width: 394px;
+  height: 413px;
+  margin: 27px 46px;
+  object-fit: fill;
+}
+
+.GalleryAppScreenPair {
+  display: flex;
+  width: 551px;
+  height: 560px;
+}
+
+.GalleryAppScreenPair > div {
+  width: 50%;
+  height: 560px;
+  overflow: hidden;
+  background: #000;
+}
+
+.GalleryAppScreenPair > div:first-child {
+  border-radius: 22px 0 0 22px;
+}
+
+.GalleryAppScreenPair > div:last-child {
+  border-radius: 0 22px 22px 0;
+}
+
+.GalleryAppScreenPair img {
+  width: 476px;
+  height: 488px;
+  max-width: none;
+  object-fit: cover;
+}
+
+.GalleryAppScreenPair > div:first-child img {
+  transform: translate(37px, -25px);
+}
+
+.GalleryAppScreenPair > div:last-child img {
+  transform: translate(-237px, 89px);
+}
+
+.GalleryLifestyleRow > img {
+  width: 550px;
+  height: 560px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.VideoBrandMotion {
+  width: 651px;
+  height: 417px;
+  border-radius: 22px;
+}
+
+.GalleryMascotCard {
+  position: relative;
+  width: 459px;
+  height: 417px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #000;
+}
+
+.GalleryMascotCard img {
+  position: absolute;
+  left: 0;
+  bottom: 30px;
+  width: 198px;
+  height: 245px;
+}
+
+.MascotSpeechBubble {
+  position: absolute;
+  z-index: 2;
+  top: 186px;
+  left: 118px;
+  width: 313px;
+  transform: rotate(-7.16deg);
+  border-radius: 999px;
+  background: #fff;
+  padding: 10px 16px;
+  color: #1c1b1f;
+  font-family: "Onest:Medium", sans-serif;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 16px;
+  text-align: center;
+}
+
+.ImageContextualCityShowcase {
+  width: 1112px;
+  height: 766px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.GalleryFinalShowcaseRow > img {
+  width: 767px;
+  height: 535px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.VideoAppWalkthrough {
+  width: 335px;
+  height: 535px;
+  border-radius: 22px;
+}
+
+.ClosingStatement {
+  display: flex;
+  width: 672px;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0 80px;
+}
+
+.ClosingStatement h2 {
+  width: 510px;
+  font-size: 45px;
+  font-weight: 200;
+  line-height: 56px;
+  text-align: center;
+}
+
+.NavigationBackToProjects {
+  z-index: 1;
+  display: flex;
+  width: 1200px;
+  align-items: center;
+  gap: 24px;
+  border: 0;
+  background: transparent;
+  padding: 40px;
+  color: #000;
+  font-family: "Inter:Extra Light", Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 200;
+  line-height: 28px;
+  text-align: left;
+}
+
+.NavigationBackToProjects > button:last-child {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.FooterContacts {
+  z-index: 1;
+  display: flex;
+  width: 1200px;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px 40px 80px;
+}
+
+.FooterContactRow {
+  display: grid;
+  grid-template-columns: 1fr auto 469px;
+  justify-content: space-between;
+}
+
+.FooterContactRow > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.FooterContactRow span {
+  opacity: 0.4;
+}
+
+.FooterContactRow a {
+  color: #000;
+  text-decoration: none;
+}
+
+.FooterContactRow > div:last-child a {
+  text-decoration: underline;
+}
+
+.DecorationFooterMascot {
+  position: absolute;
+  right: -20px;
+  bottom: -100px;
+  width: 697px;
+  height: 790px;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .FlaneurCaseStudyDesktop1920Light {
+    min-width: 0;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .PageContentContainer {
+    width: 100%;
+    gap: 32px;
+    padding: 20px 32px 40px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .NavigationAuthorSlot {
+    width: 105px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .MainCaseStudy {
+    gap: 32px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .Hero {
+    gap: 24px;
+    padding-top: 16px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroIntroColumn {
+    min-width: 0;
+    flex: 1;
+    gap: 28px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack,
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack h1,
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack p {
+    width: 100%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack {
+    gap: 10px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroBrandIcons {
+    width: 226px;
+    height: 70.393px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .CaseStudySections {
+    gap: 40px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .IdeaAndProblem,
+  .FlaneurCaseStudyDesktop1920Light .Research,
+  .FlaneurCaseStudyDesktop1920Light .HomeScreen,
+  .FlaneurCaseStudyDesktop1920Light .RouteBuilder,
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTesting,
+  .FlaneurCaseStudyDesktop1920Light .RouteSelection,
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperience,
+  .FlaneurCaseStudyDesktop1920Light .Summary {
+    gap: 28px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .LabelContentRow,
+  .FlaneurCaseStudyDesktop1920Light .Fact,
+  .FlaneurCaseStudyDesktop1920Light .InsightRow {
+    grid-template-columns: 176px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .LabelContentRow > div {
+    gap: 8px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchContentStack {
+    gap: 20px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .InsightRow h3 {
+    width: 176px;
+    font-family: "Inter:Regular", Inter, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoProductOverview {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 770 / 364.066;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 770 / 897.078;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts img {
+    width: 100%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts img:nth-child(1) {
+    height: 48.239%;
+    border-radius: 15.112px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts img:nth-child(2) {
+    top: 43.184%;
+    height: 35.069%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts img:nth-child(3) {
+    top: 70.674%;
+    height: 29.326%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HomeScreenVideoShowcase {
+    height: auto;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HomeScreenVideoShowcase > div {
+    width: 242px;
+    height: 529.908px;
+    border-radius: 24.78px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteBuilderImageCrop {
+    width: 100%;
+    height: 748px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteBuilderImageCrop img {
+    transform: translate(1px, -7px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow img {
+    height: 355.093px;
+    border-radius: 15.469px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow img:last-child {
+    height: 348.335px;
+    border-radius: 15.16px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteSelectionImageCrop {
+    width: 100%;
+    height: 680px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteSelectionImageCrop img {
+    width: 111.04%;
+    height: 639px;
+    transform: translate(-5.55%, 18px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceShowcaseStack {
+    padding: 24px 0;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceCollageCrop {
+    width: 100%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceScreenComparison {
+    display: grid;
+    width: 100%;
+    height: auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceScreenComparison img {
+    position: static;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 174 / 376.216;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingScreen1 {
+    order: 4;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingScreen2 {
+    order: 1;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingScreen3 {
+    order: 2;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingScreen4 {
+    order: 3;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryBrandAndAppRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryLifestyleRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryMotionAndMascotRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryFinalShowcaseRow {
+    align-items: center;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryBrandAndAppRow > img {
+    width: 275px;
+    height: 205.053px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ImageAppShowcase {
+    width: 485px;
+    height: 466px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair {
+    width: 380.345px;
+    height: 386.558px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div {
+    height: 386.558px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair img {
+    width: 328.725px;
+    height: 337.04px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div:first-child img {
+    transform: translate(25.68px, -17px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div:last-child img {
+    transform: translate(-164.4px, 61.27px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryLifestyleRow > img {
+    width: 379.655px;
+    height: 386.558px;
+    border-radius: 15.186px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoBrandMotion {
+    width: 301px;
+    height: 417px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryMascotCard {
+    width: 459px;
+    height: 417px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryMascotCard img {
+    width: 190.023px;
+    height: 237.401px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ImageContextualCityShowcase {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 770 / 530.414;
+    border-radius: 15.234px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryFinalShowcaseRow > img {
+    width: 528.966px;
+    height: 368.966px;
+    border-radius: 15.172px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoAppWalkthrough {
+    width: 231.034px;
+    height: 368.966px;
+    border-radius: 15.172px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ClosingStatement {
+    width: 100%;
+    padding: 60px 0 52px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ClosingStatement h2 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .NavigationBackToProjects {
+    width: 100%;
+    gap: 20px;
+    padding: 28px 32px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .FooterContacts {
+    width: 100%;
+    gap: 32px;
+    padding: 20px 32px 160px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .FooterContactRow {
+    grid-template-columns: 315px 100px 315px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .DecorationFooterMascot {
+    right: 0;
+    bottom: 0;
+    width: 198px;
+    height: 199.699px;
+  }
+}
+
+@media (max-width: 600px) {
+  .FlaneurCaseStudyDesktop1920Light .PageContentContainer {
+    gap: 24px;
+    padding: 16px 24px 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .NavigationContactLinks {
+    gap: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .MainCaseStudy {
+    gap: 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .Hero {
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 6px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroIntroColumn {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroTextStack h1 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HeroBrandIcons {
+    width: 206px;
+    height: 64.164px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .CaseStudySections {
+    gap: 32px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .IdeaAndProblem,
+  .FlaneurCaseStudyDesktop1920Light .Research,
+  .FlaneurCaseStudyDesktop1920Light .HomeScreen,
+  .FlaneurCaseStudyDesktop1920Light .RouteBuilder,
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTesting,
+  .FlaneurCaseStudyDesktop1920Light .RouteSelection,
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperience,
+  .FlaneurCaseStudyDesktop1920Light .Summary {
+    gap: 20px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .LabelContentRow,
+  .FlaneurCaseStudyDesktop1920Light .Fact,
+  .FlaneurCaseStudyDesktop1920Light .InsightRow {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .LabelContentRow > div {
+    gap: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ProjectFacts {
+    gap: 16px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchContentStack {
+    gap: 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .InsightRow h3 {
+    width: 100%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoProductOverview {
+    aspect-ratio: 342 / 161.702;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts {
+    aspect-ratio: 342 / 398.437;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ResearchArtifacts img:nth-child(1) {
+    border-radius: 6.712px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HomeScreenVideoShowcase {
+    gap: 12px;
+    padding: 16px 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .HomeScreenVideoShowcase > div {
+    width: calc((100% - 12px) / 2);
+    height: auto;
+    aspect-ratio: 153 / 335.024;
+    border-radius: 15.667px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteBuilderImageCrop {
+    height: 748px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow img,
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow img:last-child {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 320.427;
+    border-radius: 13.959px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .UsabilityTestingComparisonRow img:last-child {
+    aspect-ratio: 342 / 314.329;
+    border-radius: 13.68px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteSelectionImageCrop {
+    height: 680px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .RouteSelectionImageCrop img {
+    width: 111.04%;
+    height: 639px;
+    transform: translate(-5.55%, 18px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceShowcaseStack {
+    padding: 12px 0;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceScreenComparison {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .WalkingExperienceScreenComparison img {
+    aspect-ratio: 153 / 330.811;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VisualGallery,
+  .FlaneurCaseStudyDesktop1920Light .GalleryBrandAndAppRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryLifestyleRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryMotionAndMascotRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryFinalShowcaseRow {
+    gap: 12px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryBrandAndAppRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryLifestyleRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryMotionAndMascotRow,
+  .FlaneurCaseStudyDesktop1920Light .GalleryFinalShowcaseRow {
+    flex-direction: column;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryBrandAndAppRow > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 255.012;
+    border-radius: 9999px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ImageAppShowcase {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 328.683;
+    border-radius: 15.513px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ImageAppShowcase img {
+    width: 81.22%;
+    height: 88.53%;
+    margin: 5.76% 9.41%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 347.586;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div {
+    height: 100%;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair img {
+    width: 296px;
+    height: 302.67px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div:first-child img {
+    transform: translate(23.1px, -15.3px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryAppScreenPair > div:last-child img {
+    transform: translate(-147.6px, 55.1px);
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryLifestyleRow > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 348.218;
+    border-radius: 13.68px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoBrandMotion {
+    width: 100%;
+    height: 0.528px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryMascotCard {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 310.706;
+    border-radius: 16.392px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryMascotCard img {
+    bottom: 22.1px;
+    width: 141.585px;
+    height: 176.887px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .MascotSpeechBubble {
+    top: 138.54px;
+    left: 87.55px;
+    width: 233.267px;
+    padding: 8.941px 11.922px;
+    font-size: 14.157px;
+    line-height: 11.922px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ImageContextualCityShowcase {
+    aspect-ratio: 342 / 235.586;
+    border-radius: 6.766px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .GalleryFinalShowcaseRow > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 238.553;
+    border-radius: 9.81px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .VideoAppWalkthrough {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 546.179;
+    border-radius: 22.46px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ClosingStatement {
+    padding: 40px 0 32px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .ClosingStatement h2 {
+    width: 100%;
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .NavigationBackToProjects {
+    gap: 14px;
+    padding: 18px 24px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .FooterContacts {
+    gap: 24px;
+    padding: 12px 24px 148px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .FooterContactRow {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .FlaneurCaseStudyDesktop1920Light .DecorationFooterMascot {
+    width: 148px;
+    height: 149.271px;
+  }
+}

@@ -448,6 +448,10 @@ footer a:active {
   gap: 40px;
 }
 
+.project-card[role="link"] {
+  cursor: pointer;
+}
+
 .project-heading {
   display: flex;
   min-height: 70px;
