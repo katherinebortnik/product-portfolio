@@ -24,6 +24,7 @@ export default defineConfig(({ mode }) => {
       figmaModuleLoadRetry(),
       figmaDependencyInstallReload(),
       figmaReactRefreshBoundaryFallback(),
+      fixGitHubPagesAssetPaths(),
       figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
       figmaLinkedPackageSourcemaps(),
     ],
@@ -979,6 +980,25 @@ function figmaDependencyInstallReload(): Plugin {
             })
         }, 150)
       })
+    },
+  }
+}
+
+
+
+function fixGitHubPagesAssetPaths(): Plugin {
+  return {
+    name: 'fix-github-pages-asset-paths',
+    transformIndexHtml(html) {
+      return html.replace(/(src|href)="\/assets\//g, '$1="/product-portfolio/assets/')
+    },
+    transform(code, id) {
+      if (!/\.(tsx?|jsx?|css|html)$/.test(id)) return null
+      if (!code.includes('/assets/')) return null
+      return {
+        code: code.replaceAll('"/assets/', '"/product-portfolio/assets/').replaceAll("'/assets/", "'/product-portfolio/assets/"),
+        map: null,
+      }
     },
   }
 }
