@@ -1,0 +1,35 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="198.024" height="245.401" viewBox="0 0 198.024 245.401" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Illustration / Mascot" filter="url(#filter0_d_0_15)">
+<path id="Mascot / Body" d="M4 234.28V98.9182L22.2218 91.1089L62.4209 63.2209L80.4841 14.1924L107.579 0L160.478 14.1924L155.317 158.697L126.932 196.114L103.708 227.079L74.0329 237.401H17.2632L4 234.28Z" fill="#B38AFF"/>
+<path id="Mascot / Detail 01" d="M117.889 19.3527H133.371L144.983 30.9647L142.403 46.4474L129.501 51.6082H117.889L110.147 30.9647L117.889 19.3527Z" fill="white"/>
+<path id="Mascot / Detail 02" d="M122.484 27.0971H131.659L138.54 33.5998L137.011 42.2701L129.366 45.1602H122.484L117.897 33.5998L122.484 27.0971Z" fill="black"/>
+<path id="Mascot / Detail 03" d="M157.897 42.5795L146.285 60.6426H175.96L194.024 42.5795H157.897Z" fill="#FF6200"/>
+<g id="Mascot / Masked Accent">
+<mask id="mask0_0_15" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="4" y="0" width="157" height="238">
+<path id="Mask / Body" d="M4.00032 234.28V98.9182L22.2221 91.1089L62.4213 63.2209L80.4844 14.1924L107.579 0L160.478 14.1924L155.317 158.697L126.932 196.114L103.708 227.079L74.0333 237.401H17.2635L4.00032 234.28Z" fill="#B38AFF"/>
+</mask>
+<g mask="url(#mask0_0_15)">
+<g id="Mascot / Accent Fill" filter="url(#filter1_f_0_15)">
+<path d="M157.894 159.987V86.4439L135.96 101.927L116.607 109.668L88.2216 126.441L77.8998 159.987L70.1585 181.92V203.854L103.704 227.078L157.894 159.987Z" fill="#FF6200"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_15" x="1.19209e-07" y="0" width="198.024" height="245.401" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_15"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_15" result="shape"/>
+</filter>
+<filter id="filter1_f_0_15" x="50.1585" y="66.4439" width="127.735" height="180.634" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_0_15"/>
+</filter>
+</defs>
+</svg>

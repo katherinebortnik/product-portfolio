@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="696.559" height="790.435" viewBox="0 0 696.559 790.435" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Decoration / Footer Mascot">
+<path id="Mascot / Silhouette" d="M198.871 364.208L84.4603 504.679L12.0001 690.279H696.559L637.446 504.679L584.055 423.32L517.95 338.148L487.441 174.794L472.822 49.578L366.674 0L278.959 37.5013L234.466 193.863L198.871 364.208Z" fill="#B38AFF"/>
+<g id="Mascot / Lower Accent" filter="url(#filter0_f_0_27)">
+<path d="M441.326 417.121L378.4 365L252.548 459.707L181.359 569.668L100 690.435H580.526L559.55 569.668L441.326 417.121Z" fill="#FF6200"/>
+</g>
+<path id="Mascot / Upper Detail 01" d="M364.766 59.1133L310.738 157.915L369.215 255.519L421.971 150.006L364.766 59.1133Z" fill="#FF6200"/>
+<path id="Mascot / Upper Detail 02" d="M367.308 90.2559L310.738 157.912L367.308 235.812L421.971 150.004L367.308 90.2559Z" fill="#C04000"/>
+<path id="Mascot / Left Detail" d="M274.483 69.0621L287.879 71.1628L294.169 96.7006L286.926 128.3L274.092 137.199L264.045 135.624L264.027 91.974L274.483 69.0621Z" fill="white"/>
+<path id="Mascot / Right Detail" d="M460.083 138.248L473.479 136.148L479.768 110.61L472.525 79.0103L459.692 70.1111L449.645 71.6866L449.627 115.337L460.083 138.248Z" fill="white"/>
+<path id="Mascot / Left Highlight" d="M275.692 85.979L284.064 87.2919L288.288 101.388L284.151 118.651L276.26 123.384L269.981 122.4L269.45 98.4339L275.692 85.979Z" fill="#1C1B1F"/>
+<path id="Mascot / Right Highlight" d="M461.292 121.334L469.664 120.021L473.888 105.925L469.751 88.6616L461.86 83.9284L455.58 84.9131L455.049 108.879L461.292 121.334Z" fill="#1C1B1F"/>
+</g>
+<defs>
+<filter id="filter0_f_0_27" x="0" y="265" width="680.526" height="525.435" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_0_27"/>
+</filter>
+</defs>
+</svg>

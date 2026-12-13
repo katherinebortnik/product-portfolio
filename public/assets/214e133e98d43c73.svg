@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="201.471" height="228.623" viewBox="0 0 201.471 228.623" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Decoration / Footer Mascot">
+<path id="Mascot / Silhouette" d="M57.5209 105.343L24.429 145.972L3.47075 199.655H201.471L184.373 145.972L168.93 122.44L149.811 97.805L140.986 50.5571L136.758 14.3398L106.056 0L80.6852 10.8468L67.8162 56.0724L57.5209 105.343Z" fill="#B38AFF"/>
+<g id="Mascot / Lower Accent" filter="url(#filter0_f_0_27)">
+<path d="M127.648 120.646L109.447 105.571L73.0463 132.964L52.4558 164.769L28.9238 199.699H167.91L161.843 164.769L127.648 120.646Z" fill="#FF6200"/>
+</g>
+<path id="Mascot / Upper Detail 01" d="M105.504 17.0978L89.8769 45.6749L106.791 73.9056L122.05 43.3875L105.504 17.0978Z" fill="#FF6200"/>
+<path id="Mascot / Upper Detail 02" d="M106.239 26.1054L89.8769 45.6741L106.239 68.2057L122.05 43.3867L106.239 26.1054Z" fill="#C04000"/>
+<path id="Mascot / Left Detail" d="M79.3904 19.9757L83.265 20.5833L85.0842 27.9698L82.9892 37.1096L79.2773 39.6836L76.3713 39.2279L76.3662 26.6027L79.3904 19.9757Z" fill="white"/>
+<path id="Mascot / Right Detail" d="M133.072 39.9862L136.947 39.3786L138.766 31.9921L136.671 22.8523L132.959 20.2783L130.053 20.7341L130.048 33.3593L133.072 39.9862Z" fill="white"/>
+<path id="Mascot / Left Highlight" d="M79.7401 24.8686L82.1617 25.2483L83.3833 29.3255L82.1867 34.3186L79.9043 35.6876L78.0881 35.4028L77.9345 28.471L79.7401 24.8686Z" fill="#1C1B1F"/>
+<path id="Mascot / Right Highlight" d="M133.424 35.0943L135.845 34.7145L137.067 30.6374L135.87 25.6443L133.588 24.2753L131.772 24.5601L131.618 31.4919L133.424 35.0943Z" fill="#1C1B1F"/>
+</g>
+<defs>
+<filter id="filter0_f_0_27" x="0" y="76.6475" width="196.834" height="151.976" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="14.4619" result="effect1_foregroundBlur_0_27"/>
+</filter>
+</defs>
+</svg>
