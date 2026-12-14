@@ -1,6 +1,6 @@
 import "./boft-case.css";
 
-const assetPathPrefix = "/assets";
+const assetPathPrefix = "/product-portfolio/assets";
 const imgVariant1 = `${assetPathPrefix}/f615f2d19116840f.svg`;
 const imgImageBoftCharacterSet = `${assetPathPrefix}/b7c010536e282873.png`;
 const imgImageBoftKeyVisual = `${assetPathPrefix}/f76741a5a988c41b.png`;
