@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import BoftCaseStudyDesktop1920 from "./BoftCaseStudy";
 import FlaneurCaseStudyDesktop1920Light from "./FlaneurCaseStudy";
 
-A = "/product-portfolio/assets";
+const A = "/product-portfolio/assets";
 
 const assets = {
   boftGraphic: `${A}/079147ebdf09fda2.png`,
