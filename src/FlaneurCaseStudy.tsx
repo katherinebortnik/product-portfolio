@@ -1,6 +1,6 @@
 import "./flaneur-case.css";
 
-const assetPathPrefix = "/assets";
+const assetPathPrefix = "/product-portfolio/assets";
 const imgVariant1 = `${assetPathPrefix}/f615f2d19116840f.svg`;
 const imgHeroBrandIcons = `${assetPathPrefix}/e55c67d9d637fa81.png`;
 const imgImageResearchArtifact03 = `${assetPathPrefix}/88a9df1e81a6a57b.png`;
