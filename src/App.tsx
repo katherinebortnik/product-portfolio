@@ -135,7 +135,22 @@ function PreviewSet() {
         <img className="preview-phone-front" src={assets.phoneFront} alt="" />
       </PreviewCard>
       <PreviewCard label="Додо Дроп · 2026" className="preview-dodo">
-        <span className="dodo-phone" />
+        <span className="dodo-phone">
+          <video
+            src="/product-portfolio/assets/dodo-video1.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              display: "block",
+              pointerEvents: "none",
+            }}
+          />
+        </span>
         <img className="doodle-left" src={assets.doodleLeft} alt="" />
         <img className="doodle-right" src={assets.doodleRight} alt="" />
       </PreviewCard>
