@@ -134,19 +134,26 @@ export default function FlaneurCaseStudyDesktop1920Light({ onBack }: FlaneurCase
           </section>
 
           <div className="CaseStudySections" data-name="Case Study / Sections">
-            <div className="VideoProductOverview" data-name="Video / Product Overview">
+            <div className="VideoProductOverview" data-name="Video / Product Overview"
+              style={{
+                backgroundColor: "transparent",
+                borderRadius: "22px",
+                overflow: "hidden",
+              }}>
               <video
                 src="/product-portfolio/assets/flaneur-video1.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
-                controls
                 style={{
                   width: "100%",
                   height: "100%",
                   objectFit: "cover",
                   display: "block",
+                  borderRadius: "22px",
+                  backgroundColor: "transparent",
+                  pointerEvents: "none",
                 }}
               />
             </div>
