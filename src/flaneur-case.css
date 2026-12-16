@@ -224,10 +224,6 @@
   opacity: 0.6;
 }
 
-.ResearchContentStack .InsightBody {
-  opacity: 1;
-}
-
 .InsightBody p + p {
   margin-top: 28px;
 }
