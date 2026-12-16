@@ -1,11 +1,13 @@
+/* =========================================================
+   1. DESKTOP (базовый стиль, 1025px и шире)
+   ========================================================= */
 .BoftCaseStudyDesktop1920 {
   display: flex;
   width: 100%;
-  min-width: 1200px;
   min-height: 100dvh;
   flex-direction: column;
   align-items: center;
-  overflow: hidden;
+  overflow-x: hidden;
   background: #f2f2f2;
   color: #000;
   font-family: "Inter:Extra Light", Inter, sans-serif;
@@ -16,12 +18,14 @@
 
 .BoftCaseStudyDesktop1920 .PageContainer {
   display: flex;
-  width: 1200px;
+  width: 100%;
+  max-width: 1200px;
   flex-direction: column;
   align-items: center;
   gap: 20px;
   overflow: hidden;
   padding: 20px 40px 40px;
+  box-sizing: border-box;
 }
 
 .BoftCaseStudyDesktop1920 .Header {
@@ -74,6 +78,7 @@
   width: 100%;
   align-items: flex-start;
   justify-content: space-between;
+  gap: 24px;
   overflow: hidden;
   padding-top: 40px;
 }
@@ -107,6 +112,7 @@
 .BoftCaseStudyDesktop1920 .HeroCopy {
   display: flex;
   width: 560px;
+  max-width: 100%;
   flex-direction: column;
   gap: 12px;
 }
@@ -119,19 +125,27 @@
   font-size: 45px;
   font-weight: 200;
   line-height: 56px;
+  margin: 0;
+}
+
+.BoftCaseStudyDesktop1920 .HeroCopy p {
+  margin: 0;
 }
 
 .BoftCaseStudyDesktop1920 .ImageBoftCharacterSet {
   width: 367px;
   height: 114px;
   object-fit: cover;
+  flex-shrink: 0;
 }
 
 .BoftCaseStudyDesktop1920 .MediaDemoVideo {
   width: 100%;
-  height: 529px;
+  height: auto;
+  aspect-ratio: 1120 / 529;
   overflow: hidden;
   border-radius: 22px;
+  background-color: transparent;
 }
 
 .BoftCaseStudyDesktop1920 .Divider {
@@ -164,15 +178,18 @@
   font-size: 19px;
   font-weight: 400;
   line-height: 28px;
+  margin: 0;
+}
+
+.BoftCaseStudyDesktop1920 .IdeaBody p,
+.BoftCaseStudyDesktop1920 .MotionBody p {
+  font-family: "Inter:Extra Light", Inter, sans-serif;
+  font-weight: 200;
+  margin: 0;
 }
 
 .BoftCaseStudyDesktop1920 .IdeaAndProblemContent h3:not(:first-child) {
   margin-top: 0;
-}
-
-.BoftCaseStudyDesktop1920 .IdeaAndProblemContent .regular {
-  font-family: "Inter:Regular", Inter, sans-serif;
-  font-weight: 400;
 }
 
 .BoftCaseStudyDesktop1920 .ProjectDetails {
@@ -200,7 +217,7 @@
 
 .BoftCaseStudyDesktop1920 .ArtworkHeroCrop {
   width: 100%;
-  height: 1150px;
+  aspect-ratio: 1120 / 1150;
   overflow: hidden;
   border-radius: 22px;
 }
@@ -208,8 +225,8 @@
 .BoftCaseStudyDesktop1920 .ArtworkHeroBackground {
   position: relative;
   width: 100%;
-  height: 1320px;
-  transform: translateY(-170px);
+  height: 114.78%;
+  transform: translateY(-12.88%);
   overflow: hidden;
   border-radius: 22px;
   background: #0f1222;
@@ -217,10 +234,10 @@
 
 .BoftCaseStudyDesktop1920 .ArtworkHeroBackground img {
   position: absolute;
-  top: 176px;
+  top: 13.33%;
   left: 0;
-  width: 1120px;
-  height: 1073px;
+  width: 100%;
+  height: 81.29%;
   object-fit: cover;
 }
 
@@ -238,21 +255,22 @@
   padding: 40px 0;
 }
 
-.BoftCaseStudyDesktop1920 .MotionRationaleContent > div {
+.BoftCaseStudyDesktop1920 .MotionRationaleContent .MotionBody {
   opacity: 0.6;
 }
 
 .BoftCaseStudyDesktop1920 .GalleryIntroRow {
   display: grid;
-  width: 1100px;
-  grid-template-columns: 550px 550px;
+  width: 100%;
+  max-width: 1100px;
+  grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
 
 .BoftCaseStudyDesktop1920 .GalleryIntroRow > img,
 .BoftCaseStudyDesktop1920 .ImageVirtualCountdownConcept {
-  width: 550px;
-  height: 601px;
+  width: 100%;
+  aspect-ratio: 550 / 601;
   overflow: hidden;
   border-radius: 22px;
 }
@@ -262,9 +280,9 @@
 }
 
 .BoftCaseStudyDesktop1920 .ImageVirtualCountdownConcept img {
-  width: 550px;
-  height: 697px;
-  transform: translateY(-96px);
+  width: 100%;
+  height: 115.97%;
+  transform: translateY(-13.77%);
   object-fit: cover;
 }
 
@@ -278,13 +296,14 @@
 .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow {
   display: grid;
   width: 100%;
-  height: 592px;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
 
 .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div {
   position: relative;
+  width: 100%;
+  aspect-ratio: 555 / 592;
   overflow: hidden;
   border-radius: 22px;
 }
@@ -292,68 +311,69 @@
 .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow img {
   position: absolute;
   top: 0;
-  width: 614px;
-  height: 614px;
+  width: 110.63%;
+  height: 103.72%;
   object-fit: cover;
 }
 
 .BoftCaseStudyDesktop1920 .CardCountdownRingCrop img {
-  left: -22px;
+  left: -3.96%;
 }
 
 .BoftCaseStudyDesktop1920 .CardClockCrop img {
-  left: -29px;
+  left: -5.23%;
 }
 
 .BoftCaseStudyDesktop1920 .GalleryThreeColumnRow {
   display: grid;
   width: 100%;
-  height: 367px;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
 }
 
 .BoftCaseStudyDesktop1920 .GalleryThreeColumnRow img {
   width: 100%;
-  height: 367px;
+  aspect-ratio: 1 / 1;
   border-radius: 22px;
   object-fit: cover;
 }
 
 .BoftCaseStudyDesktop1920 .ImageBrandingAndKiosk {
-  width: 1120px;
-  height: 704px;
+  width: 100%;
+  aspect-ratio: 1120 / 704;
   overflow: hidden;
   border-radius: 22px;
 }
 
 .BoftCaseStudyDesktop1920 .ImageBrandingAndKiosk img {
   width: 100%;
-  height: 709px;
-  transform: translateY(-5px);
+  height: 100.71%;
+  transform: translateY(-0.71%);
   object-fit: cover;
 }
 
 .BoftCaseStudyDesktop1920 .ImageThankYou {
-  width: 1120px;
-  height: 329px;
+  width: 100%;
+  aspect-ratio: 1120 / 329;
   overflow: hidden;
   border-radius: 22px;
 }
 
 .BoftCaseStudyDesktop1920 .ImageThankYou img {
-  width: 1120px;
-  height: 597px;
-  transform: translateY(-166px);
+  width: 100%;
+  height: 181.46%;
+  transform: translateY(-27.8%);
   object-fit: cover;
 }
 
 .BoftCaseStudyDesktop1920 .NavigationBackToProjects {
   display: flex;
-  width: 1200px;
+  width: 100%;
+  max-width: 1200px;
   align-items: center;
   gap: 24px;
   padding: 40px;
+  box-sizing: border-box;
 }
 
 .BoftCaseStudyDesktop1920 .NavigationBackToProjects > button:last-child {
@@ -361,14 +381,21 @@
   background: transparent;
   cursor: pointer;
   padding: 0;
+  color: #000;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 200;
+  line-height: 28px;
 }
 
 .BoftCaseStudyDesktop1920 .FooterContacts {
   display: flex;
-  width: 1200px;
+  width: 100%;
+  max-width: 1200px;
   flex-direction: column;
   gap: 40px;
   padding: 40px 0 80px;
+  box-sizing: border-box;
 }
 
 .BoftCaseStudyDesktop1920 .FooterDividerInset {
@@ -377,12 +404,19 @@
 
 .BoftCaseStudyDesktop1920 .FooterContactRow {
   display: grid;
-  grid-template-columns: 1fr auto 469px;
+  grid-template-columns: 1fr auto;
   justify-content: space-between;
-  padding-left: 40px;
+  padding: 0 40px;
 }
 
-.BoftCaseStudyDesktop1920 .FooterContactRow > div {
+.BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
+  display: flex;
+  gap: 180px;
+  padding-right: 140px;
+}
+
+.BoftCaseStudyDesktop1920 .FooterContactEmail,
+.BoftCaseStudyDesktop1920 .FooterContactLinksGroup > div {
   display: flex;
   flex-direction: column;
 }
@@ -396,6 +430,259 @@
   text-decoration: none;
 }
 
-.BoftCaseStudyDesktop1920 .FooterContactRow > div:last-child a {
+.BoftCaseStudyDesktop1920 .FooterContactLinksGroup > div:last-child a {
   text-decoration: underline;
+}
+
+/* =========================================================
+   2. TABLET (768px – 1024px, базовый макет 834px)
+   ========================================================= */
+@media (max-width: 1024px) {
+  .BoftCaseStudyDesktop1920 .PageContainer {
+    max-width: 834px;
+    padding: 20px 32px 36px;
+  }
+
+  .BoftCaseStudyDesktop1920 .CaseStudyContent {
+    gap: 32px;
+  }
+
+  .BoftCaseStudyDesktop1920 .CaseStudySections {
+    gap: 36px;
+  }
+
+  .BoftCaseStudyDesktop1920 .Hero {
+    padding-top: 26px;
+    gap: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroIntro {
+    flex: 1 1 0;
+    gap: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroCopy {
+    width: 100%;
+  }
+
+  .BoftCaseStudyDesktop1920 .ImageBoftCharacterSet {
+    width: 240px;
+    height: 75px;
+  }
+
+  .BoftCaseStudyDesktop1920 .SectionIdeaAndProblem {
+    gap: 28px;
+  }
+
+  .BoftCaseStudyDesktop1920 .IdeaAndProblemContent,
+  .BoftCaseStudyDesktop1920 .Detail,
+  .BoftCaseStudyDesktop1920 .MotionRationaleContent {
+    grid-template-columns: 190px 1fr;
+    gap: 20px;
+  }
+
+  .BoftCaseStudyDesktop1920 .ProjectDetails {
+    gap: 16px;
+  }
+
+  .BoftCaseStudyDesktop1920 .SectionMotionRationale {
+    gap: 28px;
+    padding: 20px 0 16px;
+  }
+
+  .BoftCaseStudyDesktop1920 .NavigationBackToProjects {
+    max-width: 834px;
+    gap: 16px;
+    padding: 28px 32px 32px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContacts {
+    max-width: 834px;
+    gap: 28px;
+    padding: 24px 0 64px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterDividerInset,
+  .BoftCaseStudyDesktop1920 .FooterContactRow {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContactRow {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
+    gap: 96px;
+    padding-right: 32px;
+  }
+}
+
+/* =========================================================
+   3. MOBILE (до 767px, базовый макет 390px)
+   ========================================================= */
+@media (max-width: 767px) {
+  .BoftCaseStudyDesktop1920 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .PageContainer {
+    max-width: 100%;
+    gap: 12px;
+    padding: 12px 20px 28px;
+  }
+
+  .BoftCaseStudyDesktop1920 .BrandHomeLink {
+    width: auto;
+    max-width: 116px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeaderContactLinks {
+    gap: 10px;
+  }
+
+  .BoftCaseStudyDesktop1920 .Header a {
+    font-size: 14px;
+  }
+
+  .BoftCaseStudyDesktop1920 .CaseStudyContent {
+    gap: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .CaseStudySections {
+    gap: 28px;
+  }
+
+  .BoftCaseStudyDesktop1920 .Hero {
+    flex-direction: column;
+    padding-top: 12px;
+    gap: 18px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroIntro {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroCopy {
+    gap: 8px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroCopy h1 {
+    font-size: 34px;
+    line-height: 40px;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeroCopy p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .ImageBoftCharacterSet {
+    width: 230px;
+    height: 71px;
+  }
+
+  /* Текст и детали переходят в 1 колонку */
+  .BoftCaseStudyDesktop1920 .SectionIdeaAndProblem {
+    gap: 18px;
+  }
+
+  .BoftCaseStudyDesktop1920 .IdeaAndProblemContent,
+  .BoftCaseStudyDesktop1920 .MotionRationaleContent {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .BoftCaseStudyDesktop1920 .IdeaAndProblemContent h3,
+  .BoftCaseStudyDesktop1920 .IdeaBody p,
+  .BoftCaseStudyDesktop1920 .MotionBody p,
+  .BoftCaseStudyDesktop1920 .DetailValue {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .ProjectDetails {
+    gap: 16px;
+  }
+
+  .BoftCaseStudyDesktop1920 .Detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .BoftCaseStudyDesktop1920 .SectionVisualDesign {
+    gap: 16px;
+  }
+
+  .BoftCaseStudyDesktop1920 .DesignOverview {
+    gap: 12px;
+  }
+
+  .BoftCaseStudyDesktop1920 .SectionMotionRationale {
+    gap: 18px;
+    padding: 12px 0 8px;
+  }
+
+  /* Галереи перестраиваются в 1 колонку */
+  .BoftCaseStudyDesktop1920 .GalleryIntroRow,
+  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow,
+  .BoftCaseStudyDesktop1920 .GalleryThreeColumnRow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .BoftCaseStudyDesktop1920 .GalleryMotionStudies {
+    gap: 12px;
+  }
+
+  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div {
+    aspect-ratio: 1 / 1;
+  }
+
+  .BoftCaseStudyDesktop1920 .NavigationBackToProjects {
+    max-width: 100%;
+    gap: 12px;
+    padding: 20px 20px 24px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContacts {
+    max-width: 100%;
+    gap: 20px;
+    padding: 16px 0 44px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterDividerInset,
+  .BoftCaseStudyDesktop1920 .FooterContactRow {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContactRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
+    gap: 36px;
+    padding-right: 0;
+  }
+}
+
+/* На совсем узких экранах (320px–360px), чтобы email в шапке не упирался в имя */
+@media (max-width: 380px) {
+  .BoftCaseStudyDesktop1920 .Header {
+    height: auto;
+    padding: 6px 0;
+  }
+
+  .BoftCaseStudyDesktop1920 .HeaderNavigation {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
 }
