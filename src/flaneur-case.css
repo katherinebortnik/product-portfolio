@@ -186,7 +186,7 @@
 .LabelContentRow h2,
 .FactLabel {
   font-family: "Inter:Regular", Inter, sans-serif;
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 28px;
 }
@@ -216,7 +216,7 @@
   width: 220px;
   font-family: "Inter:Bold", Inter, sans-serif;
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 28px;
 }
 
@@ -241,7 +241,7 @@
 .InsightBody strong {
   font-family: "Inter:Bold", Inter, sans-serif;
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .InsightBody em {
