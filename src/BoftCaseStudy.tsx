@@ -113,10 +113,30 @@ export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDeskto
           </section>
 
           <div className="CaseStudySections" data-name="Case study / Sections">
-            <div className="MediaDemoVideo" data-name="Media / Demo video">
-              <div data-name="Video / BOFT mini demo" />
+            <div className="MediaDemoVideo" data-name="Media / Demo video"
+               style={{
+                backgroundColor: "transparent",
+                borderRadius: "22px",
+                overflow: "hidden",
+              }}>
+              <video
+                src="/product-portfolio/assets/boft-video1.mp4"
+                autoPlay
+                loop
+                muted
+                playsInline
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  display: "block",
+                  borderRadius: "22px",
+                  backgroundColor: "transparent",
+                  pointerEvents: "none",
+                }}
+              />
             </div>
-
+                      
             <section className="SectionIdeaAndProblem" data-name="Section / Idea and problem">
               <div className="Divider" data-name="Divider / Idea and problem" />
               <div className="IdeaAndProblemContent" data-name="Idea and problem / Content">
