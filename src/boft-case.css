@@ -354,17 +354,17 @@
 }
 
 .BoftCaseStudyDesktop1920 .ImageThankYou {
-  width: 100%;
-  aspect-ratio: 1120 / 329;
   overflow: hidden;
   border-radius: 22px;
 }
 
 .BoftCaseStudyDesktop1920 .ImageThankYou img {
   width: 100%;
-  height: 181.46%;
-  transform: translateY(-27.8%);
+  height: 100%;
+  transform: none;
   object-fit: cover;
+  object-position: top center;
+  display: block;
 }
 
 .BoftCaseStudyDesktop1920 .NavigationBackToProjects {
@@ -635,8 +635,7 @@
     padding: 12px 0 8px;
   }
 
-  .BoftCaseStudyDesktop1920 .GalleryIntroRow,
-  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow,
+.BoftCaseStudyDesktop1920 .GalleryIntroRow,
   .BoftCaseStudyDesktop1920 .GalleryThreeColumnRow {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -646,10 +645,25 @@
     gap: 12px;
   }
 
-  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div {
-    aspect-ratio: 1 / 1;
+  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 
+  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+  }
+
+  .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow > div img {
+    position: static;
+    left: auto;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
   .BoftCaseStudyDesktop1920 .NavigationBackToProjects {
     max-width: 100%;
     gap: 12px;
