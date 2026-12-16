@@ -120,7 +120,7 @@ export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDeskto
                 overflow: "hidden",
               }}>
               <video
-                src="/product-portfolio/assets/boft-video1.mp4"
+                src="/product-portfolio/assets/Boft-Video1.mp4"
                 autoPlay
                 loop
                 muted
