@@ -88,11 +88,11 @@ function FooterContacts() {
           <a href="mailto:kborbbb@gmail.com">kborbbb@gmail.com</a>
         </div>
         <div className="FooterContactLinksGroup">
-          <div>
+          <div className="FooterContactCv">
             <span>Резюме</span>
             <a href="#boft-top">CV</a>
           </div>
-          <div>
+          <div className="FooterContactTg">
             <span>Tg</span>
             <a
               href="https://t.me/katherinebortnik"
