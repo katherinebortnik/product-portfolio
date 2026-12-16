@@ -322,56 +322,44 @@ export default function FlaneurCaseStudyDesktop1920Light({ onBack }: FlaneurCase
                   <div><img src={imgImageAppScreen01} alt="" /></div>
                   <div><img src={imgImageAppScreen01} alt="Экраны приложения" /></div>
                 </div>
-                <img src={imgImageLifestylePortrait} alt="Портрет пользователя приложения" />
-              </div>
-              <div className="GalleryMotionAndMascotRow" data-name="Gallery / Motion and Mascot Row">
-                <div className="VideoBrandMotion" data-name="Video / Brand Motion">
-                    style={{
-                    backgroundColor: "transparent",
-                    borderRadius: "22px",
-                    overflow: "hidden",
-                  }}>
-                  <video
-                    src="/product-portfolio/assets/flaneur-video2.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    style={{
-                      width: "100%",
-                      height: "100%",
-                      objectFit: "cover",
-                      display: "block",
-                      borderRadius: "22px",
-                      backgroundColor: "transparent",
-                      pointerEvents: "none",
-                    }}
-                  />
-                </div>
-                <div className="GalleryMascotCard" data-name="Gallery / Mascot Card">
-                  style={{
-                    backgroundColor: "transparent",
-                    borderRadius: "22px",
-                    overflow: "hidden",
-                  }}>
-                  <video
-                    src="/product-portfolio/assets/flaneur-video4.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    style={{
-                      width: "100%",
-                      height: "100%",
-                      objectFit: "cover",
-                      display: "block",
-                      borderRadius: "22px",
-                      backgroundColor: "transparent",
-                      pointerEvents: "none",
-                    }}
-                  />
-                </div>
-            </div>
+<div className="GalleryMotionAndMascotRow" data-name="Gallery / Motion and Mascot Row">
+  <div className="VideoBrandMotion" data-name="Video / Brand Motion">
+    <video
+      src="/product-portfolio/assets/flaneur-video2.mp4"
+      autoPlay
+      loop
+      muted
+      playsInline
+      style={{
+        width: "100%",
+        height: "100%",
+        objectFit: "cover",
+        display: "block",
+        borderRadius: "22px",
+        backgroundColor: "transparent",
+        pointerEvents: "none",
+      }}
+    />
+  </div>
+  <div className="GalleryMascotCard" data-name="Gallery / Mascot Card">
+    <video
+      src="/product-portfolio/assets/flaneur-video4.mp4"
+      autoPlay
+      loop
+      muted
+      playsInline
+      style={{
+        width: "100%",
+        height: "100%",
+        objectFit: "cover",
+        display: "block",
+        borderRadius: "22px",
+        backgroundColor: "transparent",
+        pointerEvents: "none",
+      }}
+    />
+  </div>
+</div>
               <img className="ImageContextualCityShowcase" src={imgImageContextualCityShowcase} alt="Приложение в контексте города" />
               <div className="GalleryFinalShowcaseRow" data-name="Gallery / Final Showcase Row">
                 <img src={imgImageAppScreenCollection} alt="Коллекция экранов приложения" />
