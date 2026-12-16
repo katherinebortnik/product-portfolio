@@ -26,6 +26,7 @@
   overflow: hidden;
   padding: 20px 40px 40px;
   box-sizing: border-box;
+  border: 0;
 }
 
 .BoftCaseStudyDesktop1920 .Header {
@@ -374,6 +375,7 @@
   gap: 24px;
   padding: 40px;
   box-sizing: border-box;
+  border: 0;
 }
 
 .BoftCaseStudyDesktop1920 .NavigationBackToProjects > button:last-child {
@@ -396,10 +398,12 @@
   gap: 40px;
   padding: 40px 0 80px;
   box-sizing: border-box;
+  border: 0;
 }
 
 .BoftCaseStudyDesktop1920 .FooterDividerInset {
   padding: 0 40px;
+  border: 0;
 }
 
 .BoftCaseStudyDesktop1920 .FooterContactRow {
@@ -407,10 +411,12 @@
   grid-template-columns: 1fr auto;
   justify-content: space-between;
   padding: 0 40px;
+  border: 0;
 }
 
 .BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
   display: flex;
+  flex-direction: row;
   gap: 180px;
   padding-right: 140px;
 }
@@ -514,6 +520,8 @@
   }
 
   .BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
+    display: flex;
+    flex-direction: row;
     gap: 96px;
     padding-right: 32px;
   }
@@ -585,7 +593,6 @@
     height: 71px;
   }
 
-  /* Текст и детали переходят в 1 колонку */
   .BoftCaseStudyDesktop1920 .SectionIdeaAndProblem {
     gap: 18px;
   }
@@ -628,7 +635,6 @@
     padding: 12px 0 8px;
   }
 
-  /* Галереи перестраиваются в 1 колонку */
   .BoftCaseStudyDesktop1920 .GalleryIntroRow,
   .BoftCaseStudyDesktop1920 .GalleryTwoColumnRow,
   .BoftCaseStudyDesktop1920 .GalleryThreeColumnRow {
@@ -648,32 +654,39 @@
     max-width: 100%;
     gap: 12px;
     padding: 20px 20px 24px;
+    border: 0;
   }
 
   .BoftCaseStudyDesktop1920 .FooterContacts {
     max-width: 100%;
     gap: 20px;
     padding: 16px 0 44px;
+    border: 0;
   }
 
   .BoftCaseStudyDesktop1920 .FooterDividerInset,
   .BoftCaseStudyDesktop1920 .FooterContactRow {
     padding-left: 20px;
     padding-right: 20px;
+    border: 0;
   }
 
   .BoftCaseStudyDesktop1920 .FooterContactRow {
+    display: flex;
     flex-direction: column;
     gap: 18px;
   }
 
+  /* Резюме и Tg строго рядом в одну строчку */
   .BoftCaseStudyDesktop1920 .FooterContactLinksGroup {
-    gap: 36px;
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 48px;
     padding-right: 0;
   }
 }
 
-/* На совсем узких экранах (320px–360px), чтобы email в шапке не упирался в имя */
 @media (max-width: 380px) {
   .BoftCaseStudyDesktop1920 .Header {
     height: auto;
