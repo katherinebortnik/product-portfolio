@@ -33,6 +33,14 @@ const assets = {
   chrome: `${A}/09c88fb9e9917978.png`,
 };
 
+type Screen = "portfolio" | "flaneur" | "boft";
+
+function getScreenFromHash(): Screen {
+  const hash = window.location.hash.replace(/^#/, "");
+  if (hash === "flaneur" || hash === "boft") return hash;
+  return "portfolio";
+}
+
 function Reveal({ children, className = "" }: { children: ReactNode; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -441,22 +449,71 @@ function Footer() {
 }
 
 export default function App() {
-  const [screen, setScreen] = useState<"portfolio" | "flaneur" | "boft">("portfolio");
+  const [screen, setScreen] = useState<Screen>(() => getScreenFromHash());
+  const skipNextTopScroll = useRef(true);
 
-  const showPortfolio = () => {
-    setScreen("portfolio");
-    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
+  const navigateTo = (nextScreen: Screen) => {
+    skipNextTopScroll.current = false;
+    setScreen(nextScreen);
+    const nextHash = nextScreen === "portfolio" ? "" : `#${nextScreen}`;
+    if (window.location.hash !== nextHash) {
+      window.history.pushState(null, "", nextHash || window.location.pathname + window.location.search);
+    }
   };
 
-  const showFlaneur = () => {
-    setScreen("flaneur");
-    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
-  };
+  useEffect(() => {
+    const onHashOrPop = () => {
+      skipNextTopScroll.current = true;
+      setScreen(getScreenFromHash());
+    };
+    window.addEventListener("hashchange", onHashOrPop);
+    window.addEventListener("popstate", onHashOrPop);
+    return () => {
+      window.removeEventListener("hashchange", onHashOrPop);
+      window.removeEventListener("popstate", onHashOrPop);
+    };
+  }, []);
 
-  const showBoft = () => {
-    setScreen("boft");
-    window.requestAnimationFrame(() => window.scrollTo({ top: 0 }));
-  };
+  useEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+
+    const storageKey = `portfolio-scroll:${screen}`;
+    const savedY = sessionStorage.getItem(storageKey);
+
+    if (skipNextTopScroll.current && savedY !== null) {
+      const targetY = Number(savedY);
+      if (!Number.isNaN(targetY)) {
+        window.requestAnimationFrame(() => {
+          window.scrollTo({ top: targetY, behavior: "instant" as ScrollBehavior });
+        });
+      }
+    } else if (!skipNextTopScroll.current) {
+      window.requestAnimationFrame(() => {
+        window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+      });
+    }
+
+    skipNextTopScroll.current = true;
+
+    const saveScroll = () => {
+      sessionStorage.setItem(storageKey, String(window.scrollY));
+    };
+
+    window.addEventListener("scroll", saveScroll, { passive: true });
+    window.addEventListener("pagehide", saveScroll);
+
+    return () => {
+      saveScroll();
+      window.removeEventListener("scroll", saveScroll);
+      window.removeEventListener("pagehide", saveScroll);
+    };
+  }, [screen]);
+
+  const showPortfolio = () => navigateTo("portfolio");
+  const showFlaneur = () => navigateTo("flaneur");
+  const showBoft = () => navigateTo("boft");
 
   if (screen === "flaneur") {
     return <FlaneurCaseStudyDesktop1920Light onBack={showPortfolio} />;
