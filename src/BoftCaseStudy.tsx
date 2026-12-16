@@ -23,7 +23,13 @@ type Component2Props = {
 
 function Component2({ className, variant = "1", onClick }: Component2Props) {
   return (
-    <button type="button" className={className || "Component2"} onClick={onClick} aria-label="Назад" data-variant={variant}>
+    <button
+      type="button"
+      className={className || "Component2"}
+      onClick={onClick}
+      aria-label="Назад"
+      data-variant={variant}
+    >
       <img alt="" src={imgVariant1} />
     </button>
   );
@@ -46,7 +52,12 @@ function Header() {
           <a href="#boft-contacts" data-name="Link / CV">
             CV
           </a>
-          <a href="https://t.me/katherinebortnik" target="_blank" rel="noreferrer" data-name="Link / Telegram">
+          <a
+            href="https://t.me/katherinebortnik"
+            target="_blank"
+            rel="noreferrer"
+            data-name="Link / Telegram"
+          >
             Tg
           </a>
           <a href="mailto:kborbbb@gmail.com">kborbbb@gmail.com</a>
@@ -60,7 +71,7 @@ function Detail({ label, children }: { label: string; children: string }) {
   return (
     <div className="Detail">
       <div className="DetailLabel">{label}</div>
-      <div>{children}</div>
+      <div className="DetailValue">{children}</div>
     </div>
   );
 }
@@ -72,19 +83,26 @@ function FooterContacts() {
         <div className="Divider" />
       </div>
       <div className="FooterContactRow" data-name="Footer / Contact Row">
-        <div>
+        <div className="FooterContactEmail">
           <span>Написать</span>
           <a href="mailto:kborbbb@gmail.com">kborbbb@gmail.com</a>
         </div>
-        <div>
-          <span>Резюме</span>
-          <a href="#boft-top">CV</a>
-        </div>
-        <div>
-          <span>Tg</span>
-          <a href="https://t.me/katherinebortnik" target="_blank" rel="noreferrer" data-name="Link / Telegram">
-            @katherinebortnik
-          </a>
+        <div className="FooterContactLinksGroup">
+          <div>
+            <span>Резюме</span>
+            <a href="#boft-top">CV</a>
+          </div>
+          <div>
+            <span>Tg</span>
+            <a
+              href="https://t.me/katherinebortnik"
+              target="_blank"
+              rel="noreferrer"
+              data-name="Link / Telegram"
+            >
+              @katherinebortnik
+            </a>
+          </div>
         </div>
       </div>
     </footer>
@@ -93,7 +111,11 @@ function FooterContacts() {
 
 export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDesktop1920Props) {
   return (
-    <div className="BoftCaseStudyDesktop1920" id="boft-top" data-name="BOFT / Case study / Desktop 1920">
+    <div
+      className="BoftCaseStudyDesktop1920"
+      id="boft-top"
+      data-name="BOFT / Case study / Desktop 1920"
+    >
       <div className="PageContainer" data-name="Page container">
         <Header />
 
@@ -106,19 +128,23 @@ export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDeskto
                   Boft
                 </a>
                 <h1>Дизайн интерфейса экрана автомата печати фото BOFT</h1>
-                <p>Новый Boft mini общается с пользователем через микроанимации на компактном дисплее: вместо безмолвной печати получается понятный, визуально живой диалог.</p>
+                <p>
+                  Новый Boft mini общается с пользователем через микроанимации
+                  на компактном дисплее: вместо безмолвной печати получается понятный,
+                  визуально живой диалог.
+                </p>
               </div>
             </div>
-            <img className="ImageBoftCharacterSet" src={imgImageBoftCharacterSet} alt="" data-name="Image / BOFT character set" />
+            <img
+              className="ImageBoftCharacterSet"
+              src={imgImageBoftCharacterSet}
+              alt=""
+              data-name="Image / BOFT character set"
+            />
           </section>
 
           <div className="CaseStudySections" data-name="Case study / Sections">
-            <div className="MediaDemoVideo" data-name="Media / Demo video"
-               style={{
-                backgroundColor: "transparent",
-                borderRadius: "22px",
-                overflow: "hidden",
-              }}>
+            <div className="MediaDemoVideo" data-name="Media / Demo video">
               <video
                 src="/product-portfolio/assets/Boft-Video1.mp4"
                 autoPlay
@@ -136,19 +162,35 @@ export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDeskto
                 }}
               />
             </div>
-                      
+
             <section className="SectionIdeaAndProblem" data-name="Section / Idea and problem">
               <div className="Divider" data-name="Divider / Idea and problem" />
               <div className="IdeaAndProblemContent" data-name="Idea and problem / Content">
                 <h2>Идея и проблема</h2>
-                <div>
-                  <p>Boft mini создавался как ультракомпактный фотокиоск. Вместо статичной наклейки с QR-кодом мы добавили небольшой дисплей, чтобы с первых секунд выстроить эмоциональный контакт с человеком. Исследование целевой аудитории выделило три ключевых фокуса для разных сегментов, для которых было важно:</p>
+                <div className="IdeaBody">
+                  <p>
+                    Boft mini создавался как ультракомпактный фотокиоск. Вместо статичной
+                    наклейки с QR-кодом мы добавили небольшой дисплей, чтобы с первых
+                    секунд выстроить эмоциональный контакт с человеком. Исследование целевой
+                    аудитории выделило три ключевых фокуса для разных сегментов,
+                    для которых было важно:
+                  </p>
                   <h3>Барьер ожидания</h3>
-                  <p>Ожидание при печати больших партий — главный источник трения и потери терпения у всех пользователей.</p>
+                  <p>
+                    Ожидание при печати больших партий — главный источник трения
+                    и потери терпения у всех пользователей.
+                  </p>
                   <h3>Вау-эффект</h3>
-                  <p>Творческая аудитория и те, кто печатает фото в подарок, ценят сам ритуал физической печати и ярко реагируют на визуальные детали.</p>
+                  <p>
+                    Творческая аудитория и те, кто печатает фото в подарок, ценят
+                    сам ритуал физической печати и ярко реагируют на визуальные
+                    детали.
+                  </p>
                   <h3>Приватность и автономность</h3>
-                  <p>Печатая личные кадры, люди хотят полной независимости: без участия персонала, лишних вопросов и риска показать свои фото посторонним.</p>
+                  <p>
+                    Печатая личные кадры, люди хотят полной независимости: без участия
+                    персонала, лишних вопросов и риска показать свои фото посторонним.
+                  </p>
                 </div>
               </div>
             </section>
@@ -165,43 +207,74 @@ export default function BoftCaseStudyDesktop1920({ onBack }: BoftCaseStudyDeskto
               <div className="DesignOverview" data-name="Design overview">
                 <div className="ArtworkHeroCrop" data-name="Artwork / Hero crop">
                   <div className="ArtworkHeroBackground" data-name="Artwork / Hero background">
-                    <img src={imgImageBoftKeyVisual} alt="Ключевой визуал BOFT" data-name="Image / BOFT key visual" />
+                    <img
+                      src={imgImageBoftKeyVisual}
+                      alt="Ключевой визуал BOFT"
+                      data-name="Image / BOFT key visual"
+                    />
                   </div>
                 </div>
-                <img className="ImageUserJourneyDiagram" src={imgImageUserJourneyDiagram} alt="Сценарий взаимодействия с фотокиоском" data-name="Image / User journey diagram" />
+                <img
+                  className="ImageUserJourneyDiagram"
+                  src={imgImageUserJourneyDiagram}
+                  alt="Сценарий взаимодействия с фотокиоском"
+                  data-name="Image / User journey diagram"
+                />
               </div>
 
               <section className="SectionMotionRationale" data-name="Section / Motion rationale">
                 <div className="Divider" data-name="Divider / Motion rationale" />
                 <div className="MotionRationaleContent" data-name="Motion rationale / Content">
                   <h2>Зачем здесь моушн</h2>
-                  <div>
-                    <p>Пользовательский путь аппаратно ограничен механикой печати: от сканирования QR до выдачи готовых снимков проходит от 1 до 5 минут. Основной фрикшн сосредоточен в фазе печати больших партий.</p>
-                    <p>Чтобы повысить интерес у тех, кто печатает сразу много фото и им было проще дождаться финала, не потеряв интерес к результату, мы отказались от стандартоного лоадера: интерфейс экранов непрерывно даёт понятную обратную связь, визуализирует прогресс и удерживает внимание за счёт динамичного моушна.</p>
+                  <div className="MotionBody">
+                    <p>
+                      Пользовательский путь аппаратно ограничен механикой печати:
+                      от сканирования QR до выдачи готовых снимков проходит
+                      от 1 до 5 минут. Основной фрикшн сосредоточен
+                      в фазе печати больших партий.
+                    </p>
+                    <p>
+                      Чтобы повысить интерес у тех, кто печатает сразу много фото
+                      и им было проще дождаться финала, не потеряв интерес
+                      к результату, мы отказались от стандартоного лоадера:
+                      интерфейс экранов непрерывно даёт понятную обратную связь, визуализирует
+                      прогресс и удерживает внимание за счёт динамичного моушна.
+                    </p>
                   </div>
                 </div>
               </section>
 
               <div className="GalleryIntroRow" data-name="Gallery / Intro row">
-                <img src={imgImageCountdownRing} alt="Кольцо обратного отсчёта" data-name="Image / Countdown ring" />
+                <img
+                  src={imgImageCountdownRing}
+                  alt="Кольцо обратного отсчёта"
+                  data-name="Image / Countdown ring"
+                />
                 <div className="ImageVirtualCountdownConcept">
-                  <img src={imgImageVirtualCountdownConcept} alt="Концепция визуального отсчёта" data-name="Image / Virtual countdown concept" />
+                  <img
+                    src={imgImageVirtualCountdownConcept}
+                    alt="Концепция визуального отсчёта"
+                    data-name="Image / Virtual countdown concept"
+                  />
                 </div>
               </div>
 
               <div className="GalleryMotionStudies" data-name="Gallery / Motion studies">
                 <div className="GalleryTwoColumnRow" data-name="Gallery / Two-column row">
                   <div className="CardCountdownRingCrop" data-name="Card / Countdown ring crop">
-                    <img src={imgImageCountdownRingDetail} alt="Деталь кольца обратного отсчёта" />
+                    <img
+                      src={imgImageCountdownRingDetail}
+                      alt="Деталь кольца обратного отсчёта"
+                    />
                   </div>
                   <div className="CardClockCrop" data-name="Card / Clock crop">
                     <img src={imgImageClockDetail} alt="Деталь часов" />
                   </div>
                 </div>
                 <div className="GalleryThreeColumnRow" data-name="Gallery / Three-column row">
-                  <img src={imgImageCountdownComplete} alt="Завершённый отсчёт" data-name="Image / Countdown complete" />
-                  <img src={imgImageClockState} alt="Состояние часов" data-name="Image / Clock state" />
-                  <img src={imgImagePlayState} alt="Состояние воспроизведения" data-name="Image / Play state" />
+                  <img src={imgImageCountdownComplete} alt="Завершённый отсчёт" />
+                  <img src={imgImageClockState} alt="Состояние часов" />
+                  <img src={imgImagePlayState} alt="Состояние воспроизведения" />
                 </div>
               </div>
 
